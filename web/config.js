@@ -10,5 +10,5 @@ const CONFIG = {
 
   // Your user ID from Supabase (Authentication > Users)
   // For multi-user mode, this can be removed and auth will be required
-  USER_ID: "itsjpli",
+  USER_ID: "7b0b1d07-dafa-4bf1-9f07-e02e0ada8795",
 };
